@@ -2,7 +2,7 @@
 
 ## Smart Parking Booking and Optimization System
 
-[Open the DSA presentation](https://hoang-giaaa.github.io/Nhom7-CNHHDHVN/DSA_Presentation.html)
+[Open the DSA presentation](https://hoang-giaaa.github.io/DzaHonSlide/DSA_Presentation.html)
 
 The site homepage opens the DSA presentation. Its 30 slides cover the custom hash map, AVL interval tree, min-heap, trie, sorting, and pathfinding algorithms used in the project.
 
@@ -16,7 +16,7 @@ The presentation can also be downloaded and opened offline.
 
 ## CNH–HĐH presentation
 
-[Open the existing presentation](https://hoang-giaaa.github.io/Nhom7-CNHHDHVN/Nhom7-CNHHDHVN.html).
+[Open the existing presentation](https://hoang-giaaa.github.io/DzaHonSlide/Nhom7-CNHHDHVN.html).
 
 ## GitHub Pages
 
